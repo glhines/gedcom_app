@@ -119,3 +119,4 @@ end
 # gem 'bj'
 gem "nokogiri", "~> 1.19", ">= 1.19.4"
 gem "net-http"
+gem "json", "< 3"
